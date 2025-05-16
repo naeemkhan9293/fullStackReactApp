@@ -7,9 +7,9 @@
   "type": "commonjs",
   "main": "dist/index.js",
   "scripts": {
-    "build": "rimraf dist && tsc",
-    "start": "node dist/index.js",
-    "dev": "cross-env NODE_OPTIONS=--loader=ts-node/esm nodemon --config nodemon.json"
+    "build": "node init && rimraf dist && tsc",
+    "start": "node init && node dist/index.js",
+    "dev": "node init && cross-env NODE_OPTIONS=--loader=ts-node/esm nodemon --config nodemon.json"
   },
   "dependencies": {
     "@types/cookie-parser": "^1.4.8",
